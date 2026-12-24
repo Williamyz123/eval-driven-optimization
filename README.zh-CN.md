@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Eval-Driven Optimization — Pareto 前沿与优化树](assets/hero-banner.png)
+
 **面向评测驱动（Eval-Driven）AI、ML、LLM、RAG 与 Agent 指标优化的轻量方法论与 Agent Skill。**
 
 大多数 AI 工程任务介于两类之间：一类是二元功能交付（做完即上线），另一类是开放式科研（追求方法创新）。只要你手头已经有一个**可量化的 baseline** 和**明确的优化目标**（Precision / Recall / F1、通过率、幻觉率、延迟或 Token 成本），就需要一套防自欺、不重复踩坑、不乱烧预算的迭代体系。
@@ -98,6 +100,8 @@ python3 scripts/pareto_check.py examples/routing-nodes.json \
 python3 scripts/plot_sweep.py examples/threshold-sweep.json -o /tmp/threshold-sweep.png
 ```
 
+![置信度阈值扫描示例曲线](assets/threshold-sweep.png)
+
 ### 运行单元测试
 
 ```bash
@@ -119,6 +123,7 @@ python3 -m unittest discover -s tests -v
 | [`scripts/plot_sweep.py`](scripts/plot_sweep.py) | JSON 驱动的参数 sweep 双轴绘图脚本 |
 | [`examples/routing-nodes.json`](examples/routing-nodes.json) | 多目标分级路由示例数据 |
 | [`examples/threshold-sweep.json`](examples/threshold-sweep.json) | 置信度阈值扫描示例数据 |
+| [`assets/`](assets/hero-banner.png) | README 主视觉图与示例 sweep 曲线图 |
 | [`tests/test_pareto_check.py`](tests/test_pareto_check.py) | `pareto_check.py` 单元与 CLI 测试 |
 
 ## 开源协议

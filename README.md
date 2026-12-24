@@ -2,6 +2,8 @@
 
 [中文文档](README.zh-CN.md)
 
+![Eval-Driven Optimization — Pareto Frontier & Optimization Tree](assets/hero-banner.png)
+
 **A lightweight playbook and Agent Skill for eval-driven AI, ML, LLM, RAG, and agent metric optimization.**
 
 Most AI engineering work sits between two extremes: binary feature delivery (done when it ships) and open-ended research (looking for novelty). Whenever you already have a **measurable baseline** and **quantitative targets**—precision/recall/F1, pass rate, hallucination rate, latency, or token cost—you need a disciplined way to climb the metric frontier without fooling yourself, retrying dead ends, or blowing your API budget.
@@ -98,6 +100,8 @@ Plot any single-parameter sweep JSON with left/right axes, horizontal anchor/con
 python3 scripts/plot_sweep.py examples/threshold-sweep.json -o /tmp/threshold-sweep.png
 ```
 
+![Sample confidence threshold sweep](assets/threshold-sweep.png)
+
 ### Run Unit Tests
 
 ```bash
@@ -119,6 +123,7 @@ python3 -m unittest discover -s tests -v
 | [`scripts/plot_sweep.py`](scripts/plot_sweep.py) | JSON-driven parameter sweep plotter (`matplotlib`) |
 | [`examples/routing-nodes.json`](examples/routing-nodes.json) | Sample multi-objective tiered-routing Pareto dataset |
 | [`examples/threshold-sweep.json`](examples/threshold-sweep.json) | Sample single-parameter confidence-threshold sweep dataset |
+| [`assets/`](assets/hero-banner.png) | README hero banner and rendered example sweep chart |
 | [`tests/test_pareto_check.py`](tests/test_pareto_check.py) | Unit and CLI tests for `pareto_check.py` |
 
 ## License
