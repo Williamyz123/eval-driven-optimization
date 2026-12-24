@@ -1,0 +1,69 @@
+{
+  "_comment": "Synthetic example: customer-support escalation classifier & tiered model routing (1,000-item eval set, 5-run mean). Hard constraints: precision>=0.85, cost_per_1k_usd<=4.0.",
+  "directions": {
+    "precision": "max",
+    "recall": "max",
+    "f1": "max",
+    "cost_per_1k_usd": "min",
+    "p95_latency_ms": "min"
+  },
+  "noise": {
+    "precision": 0.015,
+    "recall": 0.02,
+    "f1": 0.015,
+    "cost_per_1k_usd": 0.15,
+    "p95_latency_ms": 40
+  },
+  "nodes": [
+    {
+      "name": "baseline(strong-v1)",
+      "metrics": {
+        "precision": 0.82,
+        "recall": 0.78,
+        "f1": 0.8,
+        "cost_per_1k_usd": 4.8,
+        "p95_latency_ms": 920
+      }
+    },
+    {
+      "name": "prompt-v2",
+      "metrics": {
+        "precision": 0.86,
+        "recall": 0.82,
+        "f1": 0.84,
+        "cost_per_1k_usd": 4.65,
+        "p95_latency_ms": 890
+      }
+    },
+    {
+      "name": "prompt-v2+fewshot",
+      "metrics": {
+        "precision": 0.91,
+        "recall": 0.87,
+        "f1": 0.89,
+        "cost_per_1k_usd": 5.9,
+        "p95_latency_ms": 1120
+      }
+    },
+    {
+      "name": "cascade-fast-to-strong",
+      "metrics": {
+        "precision": 0.88,
+        "recall": 0.85,
+        "f1": 0.86,
+        "cost_per_1k_usd": 1.95,
+        "p95_latency_ms": 480
+      }
+    },
+    {
+      "name": "cascade-vote-margin",
+      "metrics": {
+        "precision": 0.86,
+        "recall": 0.84,
+        "f1": 0.85,
+        "cost_per_1k_usd": 1.35,
+        "p95_latency_ms": 410
+      }
+    }
+  ]
+}
